@@ -3,13 +3,13 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAk1TqCWJePpRVgM31TXiVNOVsTHxOXRcg",
-  authDomain: "fir-login-456f3.firebaseapp.com",
-  projectId: "fir-login-456f3",
-  storageBucket: "fir-login-456f3.firebasestorage.app",
-  messagingSenderId: "959898206908",
-  appId: "1:959898206908:web:ad7968f692cbd7824f06b9",
-  measurementId: "G-J699CHTHP0"
+ apiKey: "AIzaSyCvw0p4aO9neg1eQ4h2gM2-MzfAz5Pe1jU",
+  authDomain: "omni-mart-c7cb2.firebaseapp.com",
+  projectId: "omni-mart-c7cb2",
+  storageBucket: "omni-mart-c7cb2.firebasestorage.app",
+  messagingSenderId: "650211167707",
+  appId: "1:650211167707:web:3edcaa7b3f9ee0e43babfe",
+  measurementId: "G-3ED5MYHKQZ"
 };
 
 const app = initializeApp(firebaseConfig);
