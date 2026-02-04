@@ -1,8 +1,8 @@
-# 🥬 Fresh Basket - E-commerce Store
+# 🥬 Omni Mart - E-commerce Store
 
 A modern, responsive e-commerce web application for buying fresh vegetables and fruits. Built with React.js and Firebase.
 
-🔗 **Live Demo:** https://fresh-basket-shop.netlify.app/
+🔗 **Live Demo:** https://omni-mart-shop.netlify.app
 
 
 ## 🚀 Features
@@ -29,7 +29,7 @@ If you want to run this project on your local machine, follow these steps:
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/bhabeshprasad3-boop/fresh-basket.git](https://github.com/bhabeshprasad3-boop/fresh-basket.git)
+   
 Navigate to the project directory
 
 Bash
@@ -57,13 +57,13 @@ Bash
 
 npm run dev
 👤 Author
-Bhabesh Prasad
+SURAJ Bera
 
-GitHub: @bhabeshprasad3-boop
+GitHub: SURAJ BERA_XOXO
 
-LinkedIn:https://www.linkedin.com/in/bhabesh-prasad-89181122b/
+LinkedIn:https:/www.linkedin.com/in/suraj-bera-b964463aa/
 
-Made with ❤️ by Bhabesh
+Made with ❤️ by Suraj
 
 
 ---
