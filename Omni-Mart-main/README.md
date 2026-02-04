@@ -29,6 +29,7 @@ If you want to run this project on your local machine, follow these steps:
 
 1. **Clone the repository**
    ```bash
+   https://github.com/Suraj-Bera/Omni_Mart/tree/main/Omni-Mart-main
    
 Navigate to the project directory
 
